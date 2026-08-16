@@ -5,7 +5,7 @@ const Collections = () => {
     {
       id: 1,
       title: "Bridal Couture",
-      image: "https://images.unsplash.com/photo-1583391733975-6b28eb04bc22?q=80&w=1000&auto=format&fit=crop",
+      image: "/Bridal Couture.jpeg",
       span: "md:col-span-2 md:row-span-2"
     },
     {
@@ -17,7 +17,7 @@ const Collections = () => {
     {
       id: 3,
       title: "Festive Pret",
-      image: "https://images.unsplash.com/photo-1610030469983-98e500b686d0?q=80&w=1000&auto=format&fit=crop",
+      image: "/Festive Pret.jpg",
       span: "md:col-span-1 md:row-span-1"
     }
   ];
